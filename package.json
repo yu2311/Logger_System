@@ -1,0 +1,19 @@
+{
+  "name": "logger-system",
+  "version": "1.0.0",
+  "description": "可扩展的 TypeScript 日志系统：统一接口、四级日志、可插拔输出目的地（console / 文件…）",
+  "main": "dist/src/index.js",
+  "types": "dist/src/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "example": "ts-node examples/usage.ts",
+    "clean": "node -e \"require('fs').rmSync('dist',{recursive:true,force:true})\""
+  },
+  "keywords": ["logger", "typescript", "logging"],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.0"
+  }
+}
